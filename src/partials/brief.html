@@ -1,0 +1,112 @@
+<div class="formcard" data-reveal>
+  <form id="brief-form" data-brief novalidate>
+    <div class="fgrid">
+      <fieldset class="f f-full">
+        <legend>I want to</legend>
+        <div class="pills">
+          <input type="radio" id="in-rent" name="intent" value="rent" checked><label for="in-rent">Rent</label>
+          <input type="radio" id="in-buy" name="intent" value="buy"><label for="in-buy">Buy</label>
+          <input type="radio" id="in-sell" name="intent" value="sell"><label for="in-sell">Sell or let my property</label>
+          <input type="radio" id="in-service" name="intent" value="service"><label for="in-service">Other services</label>
+        </div>
+      </fieldset>
+      <div class="f f-full" data-service-field hidden>
+        <label for="bf-service">Which service?</label>
+        <select id="bf-service" name="service">
+          <option value="">Choose a service</option>
+          <optgroup label="Real estate">
+            <option>Land acquisition and sales</option>
+            <option>Residential, commercial or industrial property sales</option>
+            <option>Property rentals, leasing and letting</option>
+            <option>Real estate investment consultancy</option>
+            <option>Property valuation and market assessment</option>
+          </optgroup>
+          <optgroup label="Property management">
+            <option>Property maintenance and repairs</option>
+            <option>Facility management and supervision</option>
+          </optgroup>
+          <optgroup label="Land services">
+            <option>Land surveying and site mapping</option>
+            <option>Land acquisition and documentation</option>
+            <option>Land title registration and processing</option>
+            <option>Site planning and property assessment</option>
+            <option>Land searches and ownership verification</option>
+          </optgroup>
+          <optgroup label="Construction">
+            <option>Residential building construction</option>
+            <option>Commercial or industrial building construction</option>
+            <option>Renovations and extensions</option>
+          </optgroup>
+          <optgroup label="Design and project management">
+            <option>Architectural and building design</option>
+            <option>Project management and consultancy</option>
+          </optgroup>
+        </select>
+      </div>
+      <div class="f">
+        <label for="bf-type">Type of property</label>
+        <select id="bf-type" name="type">
+          <option value="">Not sure yet</option>
+          <option>Apartment</option>
+          <option>House</option>
+          <option>Townhouse</option>
+          <option>Land</option>
+          <option>Office or shop</option>
+        </select>
+      </div>
+      <div class="f">
+        <label for="bf-area" data-area-label>Which area?</label>
+        <input id="bf-area" name="area" type="text" placeholder="For example East Legon, Spintex or Tema" autocomplete="off">
+      </div>
+      <div class="f" data-budget-field>
+        <label for="bf-budget">Budget</label>
+        <select id="bf-budget" name="budget"><option value="">Choose a range</option></select>
+      </div>
+      <div class="f" data-ask-field hidden>
+        <label for="bf-ask">Asking price <span class="hint">(optional)</span></label>
+        <input id="bf-ask" name="ask" type="text" placeholder="For example GH&#8373; 2.5 million">
+      </div>
+      <div class="f" data-beds-field>
+        <label for="bf-beds">Bedrooms</label>
+        <select id="bf-beds" name="beds">
+          <option value="">Any</option>
+          <option>Studio</option>
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4</option>
+          <option>5 or more</option>
+        </select>
+      </div>
+      <div class="f f-full">
+        <label for="bf-when" data-when-label>When do you want to move?</label>
+        <select id="bf-when" name="when">
+          <option value="">Choose one</option>
+          <option>Now</option>
+          <option>In 1 to 3 months</option>
+          <option>In 3 to 6 months</option>
+          <option>Just looking for now</option>
+        </select>
+      </div>
+      <div class="f">
+        <label for="bf-name">Your name</label>
+        <input id="bf-name" name="name" type="text" autocomplete="name" required aria-describedby="bf-name-err">
+        <p class="f-error" id="bf-name-err">Add your name so we know who to ask for.</p>
+      </div>
+      <div class="f">
+        <label for="bf-phone">Phone or WhatsApp</label>
+        <input id="bf-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="024 000 0000" required aria-describedby="bf-phone-err">
+        <p class="f-error" id="bf-phone-err">Add a number we can reach you on.</p>
+      </div>
+      <div class="f f-full">
+        <label for="bf-notes">Anything else?</label>
+        <textarea id="bf-notes" name="notes" placeholder="Must-haves, deal-breakers, parking, schools nearby"></textarea>
+      </div>
+    </div>
+    <div class="form-foot">
+      <button class="btn btn-primary btn-lg" type="submit" data-magnetic><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg>Send on WhatsApp</button>
+      <p class="form-note"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>This opens WhatsApp with your message ready. Nothing is sent until you press send there.</p>
+      <div class="form-success" role="status"><b>WhatsApp should be open with your message.</b><span>If it didn't open, call us on <a href="tel:+233503877111">050 387 7111</a>.</span></div>
+    </div>
+  </form>
+</div>

@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en-GH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Properties to buy and rent | Gilnova Properties</title>
+<meta name="description" content="Houses, apartments, land and offices to buy or rent with Gilnova Properties in Ghana. Full prices, rent advance shown up front, and a reference number for every listing.">
+<meta property="og:title" content="Properties to buy and rent | Gilnova Properties">
+<meta property="og:description" content="Houses, apartments, land and offices to buy or rent in Ghana, with the full price and the rent advance shown up front.">
+<!-- DEPLOY STEP: live address -->
+<meta property="og:url" content="https://gilnova.example/listings.html">
+<link rel="canonical" href="https://gilnova.example/listings.html">
+<!-- @partial:head -->
+<meta name="theme-color" content="#0B2A16">
+<link rel="icon" href="assets/img/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/img/brand/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/brand/apple-touch-icon.png">
+<meta property="og:site_name" content="Gilnova Properties">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<!-- DEPLOY STEP: replace https://gilnova.example with the live address in og:image, og:url and the canonical link on each page -->
+<meta property="og:image" content="https://gilnova.example/assets/img/brand/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/css/site.css?v=d714ee9154">
+<script>(function(){var d=document.documentElement;d.classList.add('js');if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('motion-pending');setTimeout(function(){d.classList.remove('motion-pending')},3500);}})();</script>
+<script src="assets/js/data.js?v=85f4385e6a" defer></script>
+<script src="assets/js/icons.js?v=2a5199851f" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.31/dist/lenis.min.js" defer></script>
+<!-- @end:head -->
+<script src="assets/js/listings.js?v=9276e50dc4" defer></script>
+<script src="assets/js/site.js?v=07749f39d7" defer></script>
+</head>
+<body data-page="listings">
+<!-- @partial:header -->
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="env" aria-hidden="true"></div>
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Gilnova Properties, home">
+      <img class="brand-logo brand-logo-dark" src="assets/img/brand/logo-green.png" alt="" width="1014" height="200">
+      <img class="brand-logo brand-logo-light" src="assets/img/brand/logo-cream.png" alt="" width="1014" height="200">
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a class="nav-link" data-nav="buy" href="listings.html?purpose=sale">Buy</a>
+      <a class="nav-link" data-nav="rent" href="listings.html?purpose=rent">Rent</a>
+      <a class="nav-link" data-nav="services" href="services.html">Services</a>
+      <a class="nav-link" data-nav="about" href="about.html">About</a>
+      <a class="nav-link" data-nav="contact" href="contact.html">Contact</a>
+    </nav>
+    <a class="btn btn-primary header-cta" data-wa href="https://wa.me/233503877111"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg>Chat on WhatsApp</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><svg class="i" aria-hidden="true"><use href="#i-menu"/></svg><span class="sr-only">Open menu</span></button>
+  </div>
+</header>
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true" tabindex="-1" inert>
+  <div class="menu-top">
+    <img class="brand-logo" src="assets/img/brand/logo-cream.png" alt="Gilnova Properties" width="1014" height="200">
+    <button class="menu-close" type="button"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg><span class="sr-only">Close menu</span></button>
+  </div>
+  <nav class="menu-links" aria-label="Menu">
+    <a href="listings.html?purpose=sale">Buy <span>Homes for sale</span></a>
+    <a href="listings.html?purpose=rent">Rent <span>Places to rent</span></a>
+    <a href="services.html">Services <span>Land, build, manage</span></a>
+    <a href="index.html#owners">Sell or let <span>For owners</span></a>
+    <a href="about.html">About <span>Gilnova</span></a>
+    <a href="contact.html">Contact <span>Talk to us</span></a>
+  </nav>
+  <div class="menu-foot">
+    <a class="btn btn-inverse btn-block btn-lg" data-wa href="https://wa.me/233503877111"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg>Chat on WhatsApp</a>
+    <p>Call <a href="tel:+233503877111">050 387 7111</a> or email <a href="mailto:gilnovaproperties@gmail.com">gilnovaproperties@gmail.com</a></p>
+  </div>
+</div>
+<!-- @end:header -->
+
+<main id="main" tabindex="-1">
+  <section class="page-hero" aria-labelledby="lp-title">
+    <div class="wrap">
+      <div class="stack">
+        <p class="kicker" data-reveal>Properties</p>
+        <h1 class="display h1" id="lp-title" style="font-size:clamp(40px,6vw,88px)">All properties</h1>
+        <p class="lede" id="lp-lede" data-reveal>Every listing shows the full price, and every rental shows the advance. Quote the reference on WhatsApp to ask about one.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="filters" role="region" aria-label="Filter properties">
+    <form class="wrap filters-inner" id="filters">
+      <div class="seg" role="radiogroup" aria-label="Rent or buy">
+        <input type="radio" name="purpose" id="fp-all" value="" checked><label for="fp-all">All</label>
+        <input type="radio" name="purpose" id="fp-rent" value="rent"><label for="fp-rent">Rent</label>
+        <input type="radio" name="purpose" id="fp-sale" value="sale"><label for="fp-sale">Buy</label>
+      </div>
+      <label class="sr-only" for="f-type">Type</label>
+      <select class="fsel" id="f-type" name="type">
+        <option value="">Any type</option>
+        <option value="apartment">Apartments</option>
+        <option value="house">Houses</option>
+        <option value="townhouse">Townhouses</option>
+        <option value="land">Land</option>
+        <option value="office">Offices and shops</option>
+      </select>
+      <label class="sr-only" for="f-area">Area</label>
+      <select class="fsel" id="f-area" name="area"><option value="">Any area</option></select>
+      <label class="sr-only" for="f-beds">Bedrooms</label>
+      <select class="fsel" id="f-beds" name="beds">
+        <option value="">Any bedrooms</option>
+        <option value="1">1+ bedrooms</option>
+        <option value="2">2+ bedrooms</option>
+        <option value="3">3+ bedrooms</option>
+        <option value="4">4+ bedrooms</option>
+        <option value="5">5+ bedrooms</option>
+      </select>
+      <label class="sr-only" for="f-max">Budget</label>
+      <select class="fsel" id="f-max" name="max"><option value="">Any budget</option></select>
+      <label class="sr-only" for="f-sort">Sort</label>
+      <select class="fsel" id="f-sort" name="sort">
+        <option value="new">Newest first</option>
+        <option value="low">Price, low to high</option>
+        <option value="high">Price, high to low</option>
+      </select>
+      <button class="filters-clear" type="button" id="f-clear" hidden><svg class="i i-sm" aria-hidden="true"><use href="#i-undo"/></svg>Clear filters</button>
+      <p class="filters-count" aria-live="polite"><b id="count">0</b> <span id="count-label">properties</span></p>
+    </form>
+  </div>
+
+  <section class="results" aria-label="Results">
+    <div class="wrap">
+      <div class="grid-cards" id="results"></div>
+      <div class="empty" id="empty" hidden>
+        <h2>Nothing matches all of that yet.</h2>
+        <p>Try a wider budget or any area. Or tell us what you need, and we'll look for you, including places that come up after today.</p>
+        <div class="empty-actions">
+          <button class="btn" type="button" id="empty-clear"><svg class="i" aria-hidden="true"><use href="#i-undo"/></svg>Clear filters</button>
+          <a class="btn btn-primary" href="contact.html#brief"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg>Send your brief</a>
+        </div>
+      </div>
+      <noscript><p class="noscript">Turn on JavaScript to see our listings, or call us on 050 387 7111.</p></noscript>
+      <p class="grid-note" data-sample-note>These are sample listings for previewing the site. Photos from Unsplash.</p>
+    </div>
+  </section>
+</main>
+
+<!-- @partial:footer -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Gilnova Properties, home">
+          <img class="footer-logo" src="assets/img/brand/logo-green.png" alt="" width="1014" height="200" loading="lazy" decoding="async">
+        </a>
+        <p>Gilnova Properties is a real estate business in Ghana. We help people and businesses buy, sell, rent and build, from the land search to the keys.</p>
+      </div>
+      <nav class="footer-col" aria-label="Explore">
+        <h2>Explore</h2>
+        <ul class="footer-links">
+          <li><a href="listings.html?purpose=sale">Homes for sale</a></li>
+          <li><a href="listings.html?purpose=rent">Places to rent</a></li>
+          <li><a href="index.html#owners">Sell or let</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Services">
+        <h2>Services</h2>
+        <ul class="footer-links">
+          <li><a href="services.html#real-estate">Real estate</a></li>
+          <li><a href="services.html#land">Land services</a></li>
+          <li><a href="services.html#construction">Construction</a></li>
+          <li><a href="services.html#design">Architecture and design</a></li>
+          <li><a href="services.html#property-management">Property management</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h2>Contact</h2>
+        <ul class="footer-links">
+          <li><a href="tel:+233503877111">050 387 7111</a></li>
+          <li><a href="mailto:gilnovaproperties@gmail.com">gilnovaproperties@gmail.com</a></li>
+          <li><a data-wa href="https://wa.me/233503877111">WhatsApp</a></li>
+          <li><span>Ghana</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-legal">
+        <p>&copy; <span data-year>2026</span> Gilnova Properties. All rights reserved.</p>
+        <p class="footer-note" data-sample-note>Listings marked Sample are for preview only. Photos from Unsplash.</p>
+      </div>
+      <a class="btn btn-primary footer-cta" href="contact.html#brief">I'm interested</a>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" data-wa href="https://wa.me/233503877111" aria-label="Chat with Gilnova on WhatsApp"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg></a>
+<!-- @end:footer -->
+</body>
+</html>
