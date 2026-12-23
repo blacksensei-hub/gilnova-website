@@ -540,8 +540,13 @@ html.lenis,html.lenis body{height:auto}
 .lenis:not(.lenis-autoToggle).lenis-stopped{overflow:clip}
 .lenis [data-lenis-prevent]{overscroll-behavior:contain}
 .lenis.lenis-smooth iframe{pointer-events:none}
-.split-word{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.14em;margin-bottom:-.14em}
+/* Headings rise in word by word, each word clipped to its own box until it lands.
+   The side padding (cancelled by the margin) keeps the box from cutting the last letter,
+   which tight letter-spacing pushes past its edge. A text shadow would be cut square too,
+   so it waits for .is-landed: the boxes let go and the shadow eases in. */
+.split-word{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .06em .14em;margin:0 -.06em -.14em;text-shadow:none;transition:text-shadow var(--dur-3) var(--ease-out)}
 .split-word > span{display:inline-block;will-change:transform}
+.is-landed .split-word{overflow:visible;text-shadow:inherit}
 body.paused *,body.paused *::before,body.paused *::after{animation-play-state:paused!important}
 .anim-off *,.anim-off *::before,.anim-off *::after{animation-play-state:paused!important}
 

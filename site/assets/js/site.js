@@ -192,6 +192,8 @@
     el.setAttribute('data-split-done', '1');
     return $$('.split-word > span', el);
   }
+  // every word of a heading is in place: let go of the boxes that clipped them (.split-word in site.css)
+  function landed(el) { el.classList.add('is-landed'); }
 
   function initMotion() {
     var motionOK = hasGSAP && !RM.matches;
@@ -230,13 +232,13 @@
     var heroSplit = hero ? $$('[data-split]', hero) : [];
     splitTargets.forEach(function (el) {
       if (hero && hero.contains(el)) return;
-      gsap.to($$('.split-word > span', el), { yPercent: 0, duration: 1.05, ease: 'power4.out', stagger: 0.055, scrollTrigger: { trigger: el, start: 'top 86%', once: true } });
+      gsap.to($$('.split-word > span', el), { yPercent: 0, duration: 1.05, ease: 'power4.out', stagger: 0.055, onComplete: landed, onCompleteParams: [el], scrollTrigger: { trigger: el, start: 'top 86%', once: true } });
     });
     if (hero) {
       requestAnimationFrame(function () { hero.classList.add('is-in'); });
       var tl = gsap.timeline({ delay: 0.15 });
       var heroSingles = $$('[data-reveal]', hero);
-      heroSplit.forEach(function (el) { tl.to($$('.split-word > span', el), { yPercent: 0, duration: 1.15, ease: 'power4.out', stagger: 0.07 }, 0.1); });
+      heroSplit.forEach(function (el) { tl.to($$('.split-word > span', el), { yPercent: 0, duration: 1.15, ease: 'power4.out', stagger: 0.07, onComplete: landed, onCompleteParams: [el] }, 0.1); });
       if (heroSingles.length) tl.to(heroSingles, { opacity: 1, y: 0, duration: 1, ease: 'power3.out', stagger: 0.09 }, 0.35);
       // slow drift of the photo as the hero scrolls away
       var heroImg = $('.hero-media img', hero);
