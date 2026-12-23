@@ -3,6 +3,9 @@
 Thumbs.db
 desktop.ini
 
+# Hosting settings for this computer only
+.vercel
+
 # Dependencies and logs, if tooling is added later
 node_modules/
 *.log

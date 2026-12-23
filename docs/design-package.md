@@ -168,7 +168,7 @@ Mark, wordmark, "Your trusted real estate partner.", Explore links, phone and Wh
 
 ## 8. The engineering list
 
-GSAP + ScrollTrigger reveals (once), Lenis smooth scroll wired to the GSAP ticker (off under reduced motion and when GSAP is missing), word-split headings with an unsplit accessible name, transform/opacity-only animation, off-screen and hidden-tab pausing, `overflow-x: clip` on html and body, skip link, landmarks, `:focus-visible` in the accent, 44px targets under coarse pointer, real titles and meta, og tags with `<!-- DEPLOY STEP -->` markers, content complete with JavaScript off (except data-driven listing grids, which show a call-us note), no console errors.
+GSAP + ScrollTrigger reveals (once), Lenis smooth scroll wired to the GSAP ticker (off under reduced motion and when GSAP is missing), word-split headings with an unsplit accessible name, transform/opacity-only animation, off-screen and hidden-tab pausing, `overflow-x: clip` on html and body, skip link, landmarks, `:focus-visible` in the accent, 44px targets under coarse pointer, real titles and meta, og tags and canonical links with the live address, content complete with JavaScript off (except data-driven listing grids, which show a call-us note), no console errors.
 
 Hero film engineering (for the later version): the video loads as a Blob behind a loading ring with a 20-second timeout, scrubbing uses frame-rate-independent easing with throttled seeks and DOM writes only when something changes, captions stay legible over every frame, and the page stays complete without the video.
 

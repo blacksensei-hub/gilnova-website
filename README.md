@@ -23,6 +23,7 @@ GILNOVA/
 ├── src/partials/          Shared header, footer, head and brief form
 ├── tools/stamp.mjs        Copies the partials into every page and versions the CSS/JS links
 ├── tools/serve.py         Local preview server
+├── vercel.json            Hosting settings: publish the site/ folder only
 ├── docs/
 │   ├── design-package.md  Every design decision and line of copy
 │   └── content-to-confirm.md  What the client still needs to confirm or send
@@ -56,10 +57,11 @@ node tools/stamp.mjs
 
 There's no server, so every form opens WhatsApp with the visitor's details already typed into a message to the business number. Nothing is stored on the website. To also receive enquiries by email later, add a form service (for example Formspree).
 
-## Going live
+## Hosting
 
-1. Replace `https://gilnova.example` in the `<!-- DEPLOY STEP -->` lines (og tags, canonical links, JSON-LD) with the real address.
-2. Upload the contents of `site/` (not the folder itself) to the host, for example Hostinger.
+The site is live on Vercel at https://gilnovaproperties.vercel.app. Every push to `main` publishes it again automatically. `vercel.json` tells Vercel to publish only the `site/` folder, and there's no build step.
+
+To move to another address, such as the client's own domain, replace `https://gilnovaproperties.vercel.app` in `src/partials/head.html` and in every page in `site/` (og tags, canonical links, JSON-LD), run `node tools/stamp.mjs`, then commit and push.
 
 ## Still to do
 
